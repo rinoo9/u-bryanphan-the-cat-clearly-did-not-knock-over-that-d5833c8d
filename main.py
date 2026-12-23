@@ -238,8 +238,7 @@ def spill_and_mug():
     arc(800, 752, 50, 46, math.pi * 1.12, math.pi * 1.88, 6, (255, 255, 250), 0.7)
     # coffee still pouring out
     bezier((706, 856), (692, 884), (700, 906), (690, 928), 9, COFFEE_L, 0.95)
-    # one faint steam curl off the far edge of the spill
-    bezier((918, 906), (898, 862), (932, 824), (914, 786), 5, (255, 252, 246), 0.3)
+    # the spill is fresh enough without steam; the paw says it all
 
 
 def cat():
